@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="950.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.RegistrationFormController">
+   <children>
+      <!-- Background Pane -->
+      <Pane prefHeight="600.0" prefWidth="950.0" style="-fx-background-color: linear-gradient(to bottom right, #f5f5ff, #dcd0ff);">
+         <children>
+
+            <!-- Top Title Bar -->
+            <Pane layoutX="60.0" layoutY="20.0" prefHeight="80.0" prefWidth="830.0" style="-fx-background-color: #6a0dad; -fx-background-radius: 15;">
+               <children>
+                  <Label layoutX="230.0" layoutY="14.0" prefHeight="49.0" prefWidth="420.0" text="Student Registration">
+                     <font>
+                        <Font name="Segoe UI Bold" size="38.0" />
+                     </font>
+                     <textFill>#ffffff</textFill>
+                  </Label>
+               </children>
+            </Pane>
+
+            <!-- Form Container -->
+            <Pane layoutX="75.0" layoutY="120.0" prefHeight="439.0" prefWidth="800.0" style="-fx-background-color: #B0E0E6; -fx-background-radius: 20; -fx-border-color: #9932cc; -fx-border-radius: 20; -fx-border-width: 2;">
+               <effect>
+                  <DropShadow color="#999999" offsetX="0" offsetY="4" radius="10" />
+               </effect>
+               <children>
+
+                  <!-- Form Labels & Fields -->
+                  <Label layoutX="30.0" layoutY="30.0" text="Full Name">
+                     <font><Font name="System Bold" size="16.0" /></font>
+                  </Label>
+                  <TextField fx:id="txtFullName" layoutX="130.0" layoutY="25.0" prefWidth="220.0" style="-fx-background-radius: 8; -fx-border-color: #007bff; -fx-border-radius: 8; -fx-border-width: 2;" />
+
+                  <Label layoutX="30.0" layoutY="80.0" prefHeight="25.0" prefWidth="52.0" text="Email">
+                     <font><Font name="System Bold" size="16.0" /></font>
+                  </Label>
+                  <TextField fx:id="txtEmail" layoutX="130.0" layoutY="75.0" prefWidth="220.0" style="-fx-background-radius: 8; -fx-border-color: #007bff; -fx-border-radius: 8; -fx-border-width: 2;" />
+
+                  <Label layoutX="30.0" layoutY="130.0" prefHeight="25.0" prefWidth="59.0" text="Gender">
+                     <font><Font name="System Bold" size="16.0" /></font>
+                  </Label>
+                  <RadioButton fx:id="maleChckbox" layoutX="130.0" layoutY="130.0" mnemonicParsing="false" text="Male" />
+                  <RadioButton fx:id="femaleChckbox" layoutX="210.0" layoutY="130.0" mnemonicParsing="false" text="Female" />
+
+                  <Label layoutX="30.0" layoutY="180.0" text="Course">
+                     <font><Font name="System Bold" size="16.0" /></font>
+                  </Label>
+                  <ComboBox fx:id="comboCourse" accessibleRoleDescription="Engineering&#10;&#10;sccc&#10;&#10;ghhh" layoutX="130.0" layoutY="175.0" prefWidth="220.0" promptText="Select Course" style="-fx-background-radius: 8; -fx-border-color: #007bff; -fx-border-radius: 8; -fx-border-width: 2;">
+
+
+                  </ComboBox>
+                  <!-- Buttons -->
+                  <Button fx:id="btnSubmit" layoutX="128.0" layoutY="267.0" onAction="#submitBtnAction" prefHeight="37.0" prefWidth="129.0" style="-fx-background-color: linear-gradient(to bottom right, #28a745, #218838); -fx-text-fill: white; -fx-border-radius: 20; -fx-border-color: black; -fx-background-radius: 20;" text="Submit">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font></Button>
+                  <Button fx:id="btnReset" layoutX="128.0" layoutY="320.0" onAction="#resetBtnAction" prefHeight="43.0" prefWidth="129.0" style="-fx-background-color: linear-gradient(to bottom right, #ffc107, #e0a800); -fx-text-fill: white; -fx-background-radius: 20; -fx-border-color: black; -fx-border-radius: 20;" text="Reset">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font></Button>
+                  <Button fx:id="btnViewDetails" layoutX="118.0" layoutY="380.0" onAction="#viewDetailsBtnAction" prefHeight="37.0" prefWidth="151.0" style="-fx-background-color: linear-gradient(to bottom right, #66b2ff, #007bff); -fx-text-fill: white; -fx-background-radius: 20; -fx-border-color: black; -fx-border-radius: 20;" text="View Details">
+                     <font>
+                        <Font name="System Bold" size="16.0" />
+                     </font></Button>
+
+                  <!-- Decorative Image -->
+                  <ImageView fitHeight="432.0" fitWidth="432.0" layoutX="360.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@form2_1.jpg" />
+                     </image>
+                  </ImageView>
+
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
